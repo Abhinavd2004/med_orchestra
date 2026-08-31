@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE008",
+  "patient": { "age": 33, "sex": "female" },
+  "clinical_text": "vague malaise and occasional lightheadedness for several weeks, no clear pattern",
+  "medical_report": null,
+  "image_path": null,
+  "labs": {},
+  "history": []
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE004",
+  "patient": { "age": 58, "sex": "male" },
+  "clinical_text": "recurrent headaches with new-onset dizziness over the past two weeks",
+  "medical_report": null,
+  "image_path": "data/images/synthetic_demo_brain_mri_001.png",
+  "labs": {},
+  "history": ["hypertension", "type 2 diabetes mellitus"]
+}

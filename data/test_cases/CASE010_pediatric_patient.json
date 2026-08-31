@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE010",
+  "patient": { "age": 9, "sex": "male" },
+  "clinical_text": "intermittent headaches for two weeks, worse in the morning, occasional vomiting",
+  "medical_report": null,
+  "image_path": null,
+  "labs": {},
+  "history": []
+}

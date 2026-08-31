@@ -1,0 +1,16 @@
+{
+  "case_id": "CASE012",
+  "patient": { "age": 71, "sex": "male" },
+  "clinical_text": "headache and dizziness, patient notes similar episodes in the past that resolved on their own",
+  "medical_report": null,
+  "image_path": null,
+  "labs": {},
+  "history": [
+    "hypertension",
+    "type 2 diabetes mellitus",
+    "coronary artery disease",
+    "atrial fibrillation",
+    "chronic kidney disease",
+    "hyperlipidemia"
+  ]
+}

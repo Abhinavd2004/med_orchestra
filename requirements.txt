@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+crewai
+google-genai
+sentence-transformers
+qdrant-client
+pymupdf
+httpx
+pytest
+pytest-asyncio
+open_clip_torch
+transformers
+torch
+pillow
+# Optional: only needed when LANGFUSE_ENABLED=true (see .env.example).
+# backend/services/logging.py imports this lazily, so the app runs
+# fine without it installed as long as LANGFUSE_ENABLED stays false.
+langfuse

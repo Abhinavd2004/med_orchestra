@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE016",
+  "patient": { "age": 63, "sex": "male" },
+  "clinical_text": "headache, dizziness, and brief slurred speech noticed by spouse, resolved within the hour",
+  "medical_report": null,
+  "image_path": "data/images/synthetic_demo_brain_mri_002.jpg",
+  "labs": {},
+  "history": ["hypertension", "coronary artery disease"]
+}

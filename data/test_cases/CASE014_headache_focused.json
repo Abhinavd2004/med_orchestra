@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE014",
+  "patient": { "age": 29, "sex": "female" },
+  "clinical_text": "severe unilateral throbbing headache with nausea and light sensitivity, lasting about a day, similar to prior episodes",
+  "medical_report": null,
+  "image_path": null,
+  "labs": {},
+  "history": ["migraine"]
+}

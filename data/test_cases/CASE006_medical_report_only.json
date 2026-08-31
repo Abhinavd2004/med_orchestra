@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE006",
+  "patient": { "age": 66, "sex": "male" },
+  "clinical_text": null,
+  "medical_report": "Discharge summary: admitted for transient episode of vertigo and unsteady gait, resolved spontaneously. Neuro exam nonfocal at discharge.",
+  "image_path": null,
+  "labs": {},
+  "history": ["atrial fibrillation"]
+}

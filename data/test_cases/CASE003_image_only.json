@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE003",
+  "patient": { "age": 60, "sex": "female" },
+  "clinical_text": null,
+  "medical_report": null,
+  "image_path": "data/images/synthetic_demo_brain_mri_002.jpg",
+  "labs": {},
+  "history": []
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE009",
+  "patient": { "age": 82, "sex": "female" },
+  "clinical_text": "new confusion and unsteady gait over the past day, family reports one fall",
+  "medical_report": null,
+  "image_path": null,
+  "labs": {},
+  "history": ["hypertension", "chronic kidney disease", "prior ischemic stroke"]
+}

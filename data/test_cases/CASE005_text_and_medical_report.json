@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE005",
+  "patient": { "age": 49, "sex": "female" },
+  "clinical_text": "headache and dizziness for three days, no fever",
+  "medical_report": "Prior outpatient note: MRI brain from six months ago showed mild chronic white matter changes, no acute findings.",
+  "image_path": null,
+  "labs": {},
+  "history": ["hypertension"]
+}

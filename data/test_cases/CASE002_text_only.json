@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE002",
+  "patient": { "age": 52, "sex": "female" },
+  "clinical_text": "chest pain and shortness of breath on exertion, history of coronary artery disease",
+  "medical_report": null,
+  "image_path": null,
+  "labs": {},
+  "history": ["coronary artery disease"]
+}

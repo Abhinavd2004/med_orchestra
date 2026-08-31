@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE017",
+  "patient": { "age": 34, "sex": "female" },
+  "clinical_text": "sudden-onset shortness of breath and sharp chest pain, worse with breathing",
+  "medical_report": null,
+  "image_path": "data/images/synthetic_demo_brain_mri_002.jpg",
+  "labs": {},
+  "history": ["recent long-haul flight"]
+}

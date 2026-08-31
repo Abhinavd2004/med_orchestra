@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE007",
+  "patient": { "age": 45, "sex": "male" },
+  "clinical_text": "headache and dizziness, well-documented history of hypertension, symptoms consistent with prior similar episodes",
+  "medical_report": null,
+  "image_path": null,
+  "labs": {},
+  "history": ["hypertension"]
+}

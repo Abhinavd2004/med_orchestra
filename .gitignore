@@ -1,0 +1,11 @@
+venv/
+node_modules/
+.env
+__pycache__/
+*.pyc
+*.db
+.pytest_cache/
+logs/
+data/qdrant_local/
+data/images/uploads/
+frontend/dist/

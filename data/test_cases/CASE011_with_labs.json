@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE011",
+  "patient": { "age": 45, "sex": "male" },
+  "clinical_text": "headache and dizziness, patient reports fatigue as well",
+  "medical_report": null,
+  "image_path": null,
+  "labs": { "hemoglobin": "12.1", "blood_pressure": "158/96", "glucose": "104" },
+  "history": ["hypertension"]
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE015",
+  "patient": { "age": 37, "sex": "female" },
+  "clinical_text": "brief spinning sensation triggered by rolling over in bed, lasting under a minute, several times this week",
+  "medical_report": null,
+  "image_path": null,
+  "labs": {},
+  "history": []
+}
